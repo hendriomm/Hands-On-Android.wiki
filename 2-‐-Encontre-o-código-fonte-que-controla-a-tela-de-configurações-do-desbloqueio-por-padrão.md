@@ -15,9 +15,10 @@ Relatório.
 - **Linha relevante:** `<string name="lock_settings_picker_update_lock_title">Choose a new screen lock</string>`.
 
 ![Captura de tela 2024-07-10 180346](https://github.com/hendriomm/Hands-On-Android/assets/107960442/2dc9bc61-1b42-48a4-96b4-a36e53f787e4)
-Método Pattern acima
+Método Pattern acima, que é responsável por escolher qual activity será a próxima de acordo com a opção selecionada.
 
-![Captura de tela 2024-07-10 174914](https://github.com/hendriomm/Hands-On-Android/assets/107960442/e4c1149f-f4c0-4de9-968d-8615fbfd36c1)
+![Captura de tela 2024-07-10 174914](https://github.com/hendriomm/Hands-On-Android/assets/107960442/7d4af2e9-1b2c-4eff-be35-799241d72c1c)
+A classe que controla a tela de configurações do desbloqueio padrão
 
 ![Captura de tela 2024-07-10 151828](https://github.com/hendriomm/Hands-On-Android/assets/107960442/97fcc9dc-f00a-4e74-a2c6-f7fb55dc4dd3)
 
