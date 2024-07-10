@@ -10,7 +10,7 @@ Relatório.
 
 #### 1. Encontrar o método que é responsável por escolher qual activity seria a próxima é necessário ler o código fonte da das 1.2
 
-- **Metodologia:** Similar à Tarefa 1.1, utilizamos o Code Search para procurar a string "Choose a new screen lock", o que nos direcionou ao arquivo `[ChooseLockPattern.java](https://cs.android.com/android/platform/superproject/main/+/main:/packages/apps/Settings/src/com/android/settings/password/ChooseLockPattern.java)` correspondente.
+- **Metodologia:** Similar à Tarefa 1.1, utilizamos o Code Search para procurar a string "Choose a new screen lock", o que nos direcionou ao arquivo `[ChooseLockPattern.java]` correspondente.
 - **Resultado:** Encontramos o arquivo no seguinte caminho: `packages/apps/Settings/res/values/strings.xml`.
 - **Linha relevante:** `<string name="lock_settings_picker_update_lock_title">Choose a new screen lock</string>`.
 
