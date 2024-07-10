@@ -1,4 +1,14 @@
-packages/apps/Settings/src/com/android/settings/security/screenlock/ScreenLockSettings.java
+# Relatório de Desenvolvimento - Tarefa 2
 
-![image](https://github.com/hendriomm/Hands-On-Android/assets/107960442/0f41ff31-7e50-47e9-8744-8bc6f026fb01)
+### Especificação
+- Encontrar o método que é responsável por escolher qual activity será a próxima de acordo com a opção selecionada.
+- Encontrar o método que é responsável efetivamente inicia a próxima activity.
+- Encontrar a classe que controla a tela de configurações do desbloqueio padrão (segunda imagem de exemplo)
+Relatório.
 
+### Procedimentos
+
+#### 1. Encontrar o método 
+### Aluno Responsável
+
+**Eduardo Breno de Souza Albuquerque**
