@@ -11,9 +11,15 @@ Relatório.
 #### 1. Encontrar o método que é responsável por escolher qual activity seria a próxima é necessário ler o código fonte da das 1.2
 
 
+
+![Captura de tela 2024-07-10 180346](https://github.com/hendriomm/Hands-On-Android/assets/107960442/2dc9bc61-1b42-48a4-96b4-a36e53f787e4)
 ![Captura de tela 2024-07-10 151828](https://github.com/hendriomm/Hands-On-Android/assets/107960442/97fcc9dc-f00a-4e74-a2c6-f7fb55dc4dd3)
 
 Método Pattern acima
+
+
+![Captura de tela 2024-07-10 174433](https://github.com/hendriomm/Hands-On-Android/assets/107960442/4a5f784a-3640-4d43-b00a-f72a7f837155)
+![Captura de tela 2024-07-10 174914](https://github.com/hendriomm/Hands-On-Android/assets/107960442/e4c1149f-f4c0-4de9-968d-8615fbfd36c1)
 
 ### Aluno Responsável
 
