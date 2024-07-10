@@ -8,7 +8,7 @@ A função responsável por fazer a troca entre os estados é updateStage e foi 
 
 ![image](https://github.com/hendriomm/Hands-On-Android/assets/71401015/87ef3b2c-95d1-4156-8dba-4aacf754c0ad)
 
-Depois, foi feita uma busca no arquivo pelo nome da função para encontrar a transição entre os estados.
+Depois, foi feita uma busca no arquivo pelo nome da função para encontrar as transições entre os estados.
 
 ![image](https://github.com/hendriomm/Hands-On-Android/assets/71401015/0d93f4d7-a565-4f9b-a9e0-ac591f9d996d)
 
