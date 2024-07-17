@@ -4,6 +4,9 @@
 
 Esta é a wiki do Hands On de Android da Equipe 4!
 
+***
+
+
 Acesse os tópicos:
 
 # 1a parte - Busca no Android Search Code
