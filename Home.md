@@ -26,4 +26,8 @@ Acesse os tópicos:
 
 [6.1 Alterar o ScreenLockType](https://github.com/hendriomm/Hands-On-Android/wiki/6.1-Alterar-o-ScreenLockType)
 
+[6.2 Criar o ChooseLockDevtitans](https://github.com/hendriomm/Hands-On-Android/wiki/6.2-Criar-o-ChooseLockDevtitans)
 
+[6.3 alterar ChooseLockGeneric](https://github.com/hendriomm/Hands-On-Android/wiki/6.3-alterar-ChooseLockGeneric)
+
+[7. Integrar as alterações do clone do desbloqueio por padrão](https://github.com/hendriomm/Hands-On-Android/wiki/7.-Integrar-as-altera%C3%A7%C3%B5es-do-clone-do-desbloqueio-por-padr%C3%A3o)
