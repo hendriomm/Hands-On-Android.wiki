@@ -2,7 +2,7 @@ Esta é a wiki do Hands On de Android da Equipe 4!
 
 Acesse os tópicos:
 
-#1a parte - Busca no Android Search Code
+# 1a parte - Busca no Android Search Code
 
 [1.1‐ Encontrar o código fonte da tela de desbloqueio](https://github.com/hendriomm/Hands-On-Android/wiki/1.1%E2%80%90-Encontrar-o-c%C3%B3digo-fonte-da-tela-de-desbloqueio)
 
@@ -13,5 +13,7 @@ Acesse os tópicos:
 [2.1 Encontre a estrutura que guarda as opções de desbloqueio disponíveis](https://github.com/hendriomm/Hands-On-Android/wiki/2.1-Encontre-a-estrutura-que-guarda-as-op%C3%A7%C3%B5es-de-desbloqueio-dispon%C3%ADveis)
 
 [3‐ Multiplas telas de configuração](https://github.com/hendriomm/Hands-On-Android/wiki/3%E2%80%90-Multiplas-telas-de-configura%C3%A7%C3%A3o)
+
+# 2a parte - Alteração do código do AOSP
 
 [4‐ Desafio‐ Encontre os elementos principais de desbloqueio](https://github.com/hendriomm/Hands-On-Android/wiki/4%E2%80%90-Desafio%E2%80%90-Encontre-os-elementos-principais-de-desbloqueio)
