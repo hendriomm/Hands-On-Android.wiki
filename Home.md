@@ -14,6 +14,16 @@ Acesse os tópicos:
 
 [3‐ Multiplas telas de configuração](https://github.com/hendriomm/Hands-On-Android/wiki/3%E2%80%90-Multiplas-telas-de-configura%C3%A7%C3%A3o)
 
+[4‐ Desafio‐ Encontre os elementos principais de desbloqueio](https://github.com/hendriomm/Hands-On-Android/wiki/4%E2%80%90-Desafio%E2%80%90-Encontre-os-elementos-principais-de-desbloqueio)
+
 # 2a parte - Alteração do código do AOSP
 
-[4‐ Desafio‐ Encontre os elementos principais de desbloqueio](https://github.com/hendriomm/Hands-On-Android/wiki/4%E2%80%90-Desafio%E2%80%90-Encontre-os-elementos-principais-de-desbloqueio)
+[5.1‐Criar script bash de automação das configurações de ambiente AOSP](https://github.com/hendriomm/Hands-On-Android/wiki/5.1%E2%80%90Criar-script-bash-de-automa%C3%A7%C3%A3o-das-configura%C3%A7%C3%B5es-de-ambiente-AOSP)
+
+[5.2 Configurar o repositório git](https://github.com/hendriomm/Hands-On-Android/wiki/5.2-Configurar-o-reposit%C3%B3rio-git)
+
+[5.3 Diagrama de classes representando a conexão entre o ScreenLockType, ChooseLockGeneric e ChooseLockPattern](https://github.com/hendriomm/Hands-On-Android/wiki/5.3-Diagrama-de-classes-representando-a-conex%C3%A3o-entre-o-ScreenLockType,-ChooseLockGeneric-e-ChooseLockPattern)
+
+[6.1 Alterar o ScreenLockType](https://github.com/hendriomm/Hands-On-Android/wiki/6.1-Alterar-o-ScreenLockType)
+
+
