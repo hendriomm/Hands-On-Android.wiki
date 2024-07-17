@@ -1,4 +1,6 @@
-![Android image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.behance.net%2Fgallery%2F19461997%2FAndroid-GIF&psig=AOvVaw0G_gUB2YGPbGqsJZPHDKSv&ust=1721340940426000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCNCP8fGMr4cDFQAAAAAdAAAAABAv)
+
+![479fbd19461997 5f97cd5379eea (1)](https://github.com/user-attachments/assets/7e38d751-e6db-4c64-813f-5618398a6df0)
+
 
 Esta é a wiki do Hands On de Android da Equipe 4!
 
