@@ -129,3 +129,11 @@ private class UnlockPatternListener implements LockPatternView.OnPatternListener
 
 **Conclusão:**
 O código relevante para a definição do comportamento do grid 3x3 e a verificação do padrão inserido pelo usuário está na classe `KeyguardPatternViewController`, especificamente no `UnlockPatternListener`. A verificação do padrão ocorre na chamada `LockPatternChecker.checkCredential` dentro do método `onPatternDetected`.
+
+# Alunos Responsáveis:
+
+1. Eduardo Albuquerque
+2. Hendrio Marques
+3. Raquel Folz
+4. Matheus Silva dos Santos
+5. Mikael 
